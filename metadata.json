@@ -1,0 +1,6 @@
+{
+  "name": "Levit Inmobiliaria",
+  "description": "Sitio web oficial de Levit Inmobiliaria en el microcentro de CABA. Venta, alquiler, tasaciones sin cargo y administración de propiedades en Buenos Aires.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

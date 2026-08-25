@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+    --font-editorial: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #0b0d12;
+    color: #e5e9f0;
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-title {
+  font-family: 'Cinzel', serif;
+  letter-spacing: -0.01em;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-sans-body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0d12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272d3b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a880;
+}
+
+/* Glass & editorial borders */
+.border-editorial {
+  border-color: rgba(197, 168, 128, 0.18);
+}
+
+.border-editorial-subtle {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.bg-panel-dark {
+  background-color: #12151d;
+}
+
+.bg-panel-darker {
+  background-color: #0d0f15;
+}
+
+.bg-accent-gold {
+  background-color: #c5a880;
+}
+
+.text-accent-gold {
+  color: #d6b88f;
+}
+
+.text-accent-gold-light {
+  color: #ebd3b0;
+}
